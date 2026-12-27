@@ -1,5 +1,5 @@
 // functions/_middleware.js
-const LAUNCH_MS = Date.parse('2026-12-27T08:39:00+01:00');
+const LAUNCH_MS = Date.parse('2026-12-27T12:40:00+01:00');
 
 export async function onRequest(context) {
   const url = new URL(context.request.url);
